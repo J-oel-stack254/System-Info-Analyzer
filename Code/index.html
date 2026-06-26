@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System-Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>System-Dashboard</h1>
+    </header>
+
+    <main>
+
+        <section class="stats-section">
+
+            <h2>System Statistics</h2>
+
+            <div class="stats-container">
+
+                <div class="card">
+                    <h3>CPU Usage</h3>
+                    <p id="cpu">0%</p>
+
+                    <div class="progress">
+                        <div id="cpu-bar" class="fill"></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>RAM Usage</h3>
+                    <p id="ram">0%</p>
+
+                    <div class="progress">
+                        <div id="ram-bar" class="fill"></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Disk Usage</h3>
+                    <p id="disk">0%</p>
+
+                    <div class="progress">
+                        <div id="disk-bar" class="fill"></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Network Traffic</h3>
+                    <p id="network">0 Mbps</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="clock-section">
+            <h2>Current Time</h2>
+            <p id="clock">00:00:00</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
